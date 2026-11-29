@@ -31,16 +31,8 @@ python3 main.py
 
 Exemple d'exécution :
 
-```
-Quelle doit etre la longueur de votre mot de passe ? 16
-Type de mot de passe ?
-1: avec symboles
-2: sans symboles
-> 1
-k#9Tq!vL2@xRz7Wb
-```
+<img width="443" height="125" alt="image" src="https://github.com/user-attachments/assets/02ba0a10-ac44-4aa7-ae1c-c7c64d7857d2" />
 
-*(Remplace par une vraie exécution de ton programme, ou une capture d'écran.)*
 
 ## Comment ça marche
 
