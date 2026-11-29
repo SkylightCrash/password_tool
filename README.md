@@ -100,13 +100,9 @@ print(random.randint(0, 100))   # toujours le même résultat
 ```
 password-generator/
 ├── main.py
-├── LICENSE
 └── README.md
 ```
 
-## Licence
-
-Distribué sous licence MIT. Voir le fichier `LICENSE`.
 
 ## Avertissement
 
